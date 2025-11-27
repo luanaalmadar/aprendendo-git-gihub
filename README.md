@@ -24,3 +24,9 @@ git add .
 git config.user.name 'Seu Nome'
 git config.user.email 'Seu Email'
 ~~~
+
+<h3>Criar ponto na história do versionamento Git</h3>
+
+~~~bash
+git commit -m 'descrição do commit'
+~~~
