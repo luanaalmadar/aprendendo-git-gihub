@@ -30,3 +30,22 @@ git config.user.email 'Seu Email'
 ~~~bash
 git commit -m 'descrição do commit'
 ~~~
+
+<h3>Modificar nome da ramificação do Git</h3>
+
+~~~ bash
+git branch -M nome-da-branch
+~~~
+
+<h3> Vincular o repositório local com o remoto</h3>
+
+~~~bash
+git remote add origin https://github.com/luanaalmadar/aprendendo-git-gihub.git
+~~~
+
+<h3>Empurrar alterações locais para repositório remoto Git </h3>
+
+~~~ bash
+git push -u origin nome-da-branch
+
+~~~
